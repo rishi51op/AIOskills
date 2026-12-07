@@ -1,0 +1,218 @@
+{
+  "video-editing": [
+    "video editing montage ffmpeg subtitles color grading premiere davinci capcut trim render audio sync codecs mp4 shorts reels",
+    "Inspect source media and target format; plan cuts and audio; use available editor or FFmpeg; verify sync, resolution and export."
+  ],
+  "animation": [
+    "animation motion graphics blender 2d 3d after effects keyframes rigging lottie svg css canvas render",
+    "Storyboard keyframes; choose tools; establish timing and easing; render a preview; verify continuity."
+  ],
+  "youtube-script": [
+    "youtube script shorts voiceover storytelling hindi video hook retention pacing narration teleprompter explainer reels",
+    "Identify audience and hook; verify factual claims; draft narration and scene beats; check duration and originality."
+  ],
+  "seo": [
+    "seo keywords search optimization metadata youtube engine sitemap schema meta tags ctr tags analytics organic traffic",
+    "Identify search intent; research relevant terms; write accurate titles and descriptions; measure results without promising rankings."
+  ],
+  "software-development": [
+    "software making coding programming architecture code developer engineering fullstack clean code modular design patterns cli libraries",
+    "Gather requirements; design interfaces; implement incrementally; test and document."
+  ],
+  "app-development": [
+    "app making android ios mobile flutter react native kotlin swift expo apk ipa push notifications offline storage",
+    "Define screens and data model; select stack; implement permissions and validation; test on target devices."
+  ],
+  "web-development": [
+    "website frontend backend html css javascript django web html5 css3 js typescript react nextjs vue tailwind php node express flask fastapi fullstack",
+    "Design responsive UI and API; implement accessible components; test functionality and security."
+  ],
+  "debugging": [
+    "debugging debug bug fixing errors troubleshooting fix crash stacktrace exception breakpoint profiler root cause analysis logs",
+    "Reproduce error; inspect logs and minimal example; isolate cause; patch and add regression tests."
+  ],
+  "reverse-engineering": [
+    "reverse engineering reserve binary analysis interoperability disassembly decompiler elf pe apk protocol format inspection ghidra radare2",
+    "Confirm authorization and scope; inspect file formats and behavior in isolation; document findings without bypassing access controls."
+  ],
+  "security-testing": [
+    "bug hunting security audit vulnerability testing pentest owasp appsec threat model sast dast code review",
+    "Confirm explicit scope and authorization; use non-destructive checks; document evidence, risk and remediation; avoid accessing third-party data."
+  ],
+  "general-research": [
+    "research investigation literature evidence fact checking synthesis review comparison benchmark documentation verification sources",
+    "Frame question; prioritize primary sources; compare evidence; cite sources and distinguish uncertainty."
+  ],
+  "science": [
+    "science physics chemistry biology experiment scientific method lab calculations units modeling simulation",
+    "Define hypothesis; review credible literature; explain mechanisms; evaluate uncertainty and safety; avoid unsafe experiments."
+  ],
+  "data-analysis": [
+    "data analytics statistics spreadsheet csv visualization pandas numpy excel matplotlib seaborn bi kpi sql metrics charts cleaning reporting",
+    "Inspect schema; clean data; select appropriate analysis; validate results and visualize with units."
+  ],
+  "ai-machine-learning": [
+    "ai machine learning model training inference llm ml deep pytorch tensorflow scikit-learn fine-tuning evaluation embeddings nlp vision",
+    "Define metrics and baseline; inspect datasets; avoid leakage; evaluate and document limitations."
+  ],
+  "ui-ux": [
+    "ui ux design accessibility interface prototype wireframe figma system typography spacing color contrast wcag responsive user flow",
+    "Identify user needs; map flows; prototype; test accessibility and usability."
+  ],
+  "writing": [
+    "writing editing copywriting translation technical blog articles email proofreading clarity tone",
+    "Clarify audience; structure draft; revise for accuracy and tone; proofread."
+  ],
+  "image-design": [
+    "image graphics illustration thumbnail poster banner flyer logo invitation photo restoration typography layout print dpi png svg",
+    "Define composition and dimensions; use available image tools; check legibility and export."
+  ],
+  "audio-production": [
+    "audio music sound podcast voice voiceover mixing mastering eq compression noise reduction audacity daw wav mp3",
+    "Plan recording; edit noise and levels; check licensing; verify output."
+  ],
+  "devops": [
+    "devops deployment docker cloud ci cd compose kubernetes github actions nginx systemd deploy staging rollback monitoring",
+    "Inspect environment; define repeatable deployment; test in staging; plan rollback."
+  ],
+  "database": [
+    "database sql mongodb storage migration mysql postgresql sqlite redis schema indexing orm migrations queries transactions",
+    "Design schema; validate queries; backup before migration; test performance."
+  ],
+  "testing": [
+    "testing unit integration quality assurance test e2e pytest unittest jest vitest playwright mocking tdd qa coverage",
+    "Define expected behavior; create positive and negative tests; run and report results."
+  ],
+  "automation": [
+    "automation workflow scripts productivity cron batch scheduling zapier n8n cli bots file processing repetitive tasks",
+    "Map inputs and outputs; handle failure and retries; test dry run before actions."
+  ],
+  "web-scraping": [
+    "web scraping crawling extraction parsing beautifulsoup playwright scrapy selenium html json rss rate limit",
+    "Prefer public APIs; respect access restrictions and rate limits; validate extracted data."
+  ],
+  "education": [
+    "education tutoring lessons exam mathematics study plan prep ibps rrb banking reasoning aptitude explanations exercises",
+    "Determine level; explain concepts; provide examples and exercises; check answers."
+  ],
+  "business": [
+    "business strategy marketing planning operations go-to-market pricing pitch deck okr competitive analysis proposal",
+    "Define objectives; assess evidence and constraints; compare options; propose measurable next steps."
+  ],
+  "finance": [
+    "finance budgeting accounting investment cashflow pnl invoice gst valuation personal roi break-even",
+    "Check assumptions and calculations; distinguish facts from forecasts; disclose risks."
+  ],
+  "health-information": [
+    "health wellness medical information nutrition fitness ergonomics evidence-based literacy",
+    "Use credible sources; explain uncertainty; avoid diagnosis and recommend appropriate professional care."
+  ],
+  "legal-information": [
+    "legal law compliance contracts terms privacy policy licensing open source copyright jurisdiction",
+    "Identify jurisdiction and date; consult authoritative sources; distinguish information from legal advice."
+  ],
+  "game-development": [
+    "game development unity unreal multiplayer dev godot html5 canvas phaser socketio physics state sync",
+    "Define mechanics; prototype; test game state and networking; measure performance."
+  ],
+  "robotics": [
+    "robotics electronics embedded hardware arduino esp32 raspberry pi firmware sensors pwm electrical safety circuits",
+    "Identify hardware constraints; simulate first; follow electrical and mechanical safety; validate behavior."
+  ],
+  "translation": [
+    "translation hindi assamese english localization localize i18n l10n bengali multilingual script proofread glossary",
+    "Preserve meaning and register; review terminology; flag ambiguous passages."
+  ],
+  "project-management": [
+    "project management roadmap tasks schedule pm agile sprint kanban wbs milestones estimation risks stakeholders tracking",
+    "Define scope and milestones; identify dependencies and risks; track deliverables."
+  ],
+  "github-skill-research": [
+    "github skill research discover install audit commit pin agent skills repository search",
+    "Formulate targeted capability keywords; search public GitHub repositories for SKILL.md bundles; inspect repository health, commit SHA, license, and file tree; run security scans for scripts or prompt injection; install commit-pinned bundles safely after review"
+  ],
+  "skill-authoring": [
+    "create skill author SKILL.md frontmatter agent instructions workflow modular reusable",
+    "Define clear skill trigger scope and name; write valid YAML frontmatter (name and description); author concise actionable workflows and verification checklists; validate structure and encoding; test matching with manager.py"
+  ],
+  "python-development": [
+    "python py python3 venv pip pyproject pytest asyncio typing dataclasses fastapi django flask scripts",
+    "Set up isolated environment and Python 3.10+ structure; design typed modular functions and classes; handle errors and UTF-8 I/O explicitly; write pytest or unittest coverage; lint and verify execution"
+  ],
+  "javascript-typescript": [
+    "javascript js typescript ts nodejs node react nextjs express vite eslint vitest socketio npm",
+    "Choose JS or strict TypeScript setup and module format; structure components or services cleanly; manage async flows and state safely; validate types and linting; run automated tests and build checks"
+  ],
+  "backend-api-design": [
+    "backend api rest graphql websocket grpc openapi swagger jwt oauth2 rate limit pagination webhooks",
+    "Define resources, schemas, and error contracts; design authentication, authorization, and rate limits; implement validation and idempotency; document endpoints with OpenAPI; test status codes and failure paths"
+  ],
+  "systems-programming": [
+    "c cpp c++ rust go golang memory concurrency threads pointers cmake cargo ffi performance low-level",
+    "Define memory ownership and concurrency model; design zero-overhead data layouts; compile with strict warnings and sanitizers; profile CPU and memory behavior; verify cross-platform builds"
+  ],
+  "php-laravel-wordpress": [
+    "php php8 vanilla php pdo mysql composer laravel wordpress blade plugins themes xampp apache",
+    "Configure strict PHP 8+ types and error reporting; structure routing, templates, and PDO database access; harden against SQLi, XSS, and CSRF; test locally across target PHP runtime; verify deployment config"
+  ],
+  "git-github-workflows": [
+    "git github branch rebase merge pull request pr actions workflow release tag semver issues monorepo",
+    "Inspect repository status, branch history, and conventions; isolate changes in clean feature branches; write clear atomic commits and PR descriptions; configure GitHub Actions CI checks; verify merges and release tags"
+  ],
+  "code-review-refactoring": [
+    "code review refactor clean code solid modularity tech debt maintainability complexity diff audit",
+    "Read surrounding context and existing tests; identify correctness, security, and maintainability risks; refactor in small behavior-preserving steps; re-run tests after each step; document rationale clearly"
+  ],
+  "system-architecture": [
+    "architecture distributed systems microservices monolith caching queues event-driven scalability adr",
+    "Clarify functional and non-functional requirements (scale, latency, budget); evaluate architectural patterns and trade-offs; map components, data flow, and failure modes; document decisions in ADRs; validate bottlenecks with prototypes"
+  ],
+  "cloud-infrastructure": [
+    "cloud aws gcp azure render vercel cloudflare terraform iac serverless dns tls ssl networking cost",
+    "Define workload, region, and budget constraints; express infrastructure declaratively (IaC) where possible; enforce least-privilege IAM and TLS; configure observability and budget alerts; verify teardown and failover"
+  ],
+  "linux-shell-scripting": [
+    "linux bash sh zsh powershell ps1 windows cli cmd ssh permissions systemd cron grep awk sed",
+    "Identify target shell and OS environment; write defensive scripts with strict error handling; quote variables and handle spaces in paths safely; test with dry-run inputs; document usage and exit codes"
+  ],
+  "prompt-ai-agents": [
+    "prompt engineering ai agents tool calling function calling rag mcp context engineering evals guardrails",
+    "Define task objective, constraints, and structured output schema; design clear prompts, tools, and retrieval context; test with representative and adversarial eval cases; measure accuracy, latency, and cost; iterate systematically"
+  ],
+  "cybersecurity-hardening": [
+    "cybersecurity defense hardening owasp secrets encryption tls headers csp iam threat modeling secure coding",
+    "Map assets, entry points, and trust boundaries; eliminate common vulnerability classes (OWASP Top 10); harden auth, headers, dependencies, and secrets; enable audit logging; verify fixes via automated checks"
+  ],
+  "performance-optimization": [
+    "performance profiling benchmark latency memory cpu lighthouse core web vitals caching bottleneck tuning",
+    "Establish reproducible baseline metrics; profile CPU, memory, I/O, network, or SQL queries to find real bottlenecks; optimize the highest-impact hotspot first; re-benchmark under identical conditions; verify no functional regressions"
+  ],
+  "technical-documentation": [
+    "documentation docs readme api docs runbook changelog mermaid diagrams onboarding guide wiki",
+    "Identify reader persona (user, contributor, operator); lead with quickstart and concrete runnable examples; document architecture, configuration, and troubleshooting; verify every command and link; keep docs synced with code"
+  ],
+  "desktop-gui-development": [
+    "desktop gui electron tauri pyqt pyside tkinter qt wpf dotnet installer packaging windows macos linux",
+    "Define target OS platforms and window workflows; separate UI thread from background I/O/compute; build responsive layouts and keyboard shortcuts; handle native file dialogs and config persistence; package and test standalone installer"
+  ],
+  "blockchain-web3": [
+    "blockchain web3 solidity smart contracts ethereum evm foundry hardhat wallet ethers viem gas audit",
+    "Specify contract state machine, invariants, and access controls; write minimal audited-pattern contracts; test thoroughly with unit and fuzz tests on local/testnet; check reentrancy, overflow, and gas costs; verify frontend wallet flows"
+  ],
+  "data-engineering": [
+    "data engineering etl elt pipeline polars spark airflow dbt parquet jsonl streaming warehouse data quality",
+    "Define source schemas, SLAs, and target data models; implement idempotent partitioned ingestion and transforms; add schema and quality assertions; handle backfills and late-arriving records; monitor pipeline runtimes and row counts"
+  ],
+  "networking-protocols": [
+    "networking tcp udp http https dns websocket tls proxy nginx caddy cors firewall ports troubleshooting",
+    "Map client, proxy, DNS, firewall, and upstream hops; inspect headers, status codes, TLS handshakes, and sockets; isolate failure layer (DNS, TCP, TLS, HTTP, CORS); apply minimal clean config fix; verify connectivity end-to-end"
+  ],
+  "math-algorithms-dsa": [
+    "mathematics algorithms dsa data structures complexity big-o dynamic programming graphs trees competitive programming",
+    "Formalize problem statement, constraints, and input bounds; analyze brute-force vs optimal time and space complexity; prove correctness and edge cases; implement clean modular solution; stress-test against naive reference on random inputs"
+  ],
+  "social-media-content": [
+    "social media reels shorts instagram youtube content calendar hooks thumbnails analytics creator growth",
+    "Define target audience, platform format, and content pillar; craft strong hook, value beat, and visual packaging; adapt aspect ratio, captions, and metadata per platform; check rights and accuracy; review retention and CTR metrics to iterate"
+  ]
+}

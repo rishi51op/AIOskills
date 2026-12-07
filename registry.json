@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "description": "Curated GitHub skill discovery queries, optional user-managed trusted repos, and matching synonyms.",
+  "search_templates": [
+    "{terms} skill in:name,description,readme",
+    "agent-skills in:name,description",
+    "{terms} SKILL.md in:readme,description",
+    "claude-skills OR codex-skills OR antigravity-skills {terms}"
+  ],
+  "custom_repos": [],
+  "synonyms": {
+    "py": [
+      "python",
+      "software-development",
+      "python-development"
+    ],
+    "python": [
+      "python-development",
+      "software-development",
+      "scripting"
+    ],
+    "js": [
+      "javascript",
+      "javascript-typescript",
+      "web-development"
+    ],
+    "ts": [
+      "typescript",
+      "javascript-typescript",
+      "web-development"
+    ],
+    "react": [
+      "javascript-typescript",
+      "web-development",
+      "frontend"
+    ],
+    "nextjs": [
+      "javascript-typescript",
+      "web-development",
+      "frontend"
+    ],
+    "node": [
+      "javascript-typescript",
+      "backend-api-design",
+      "web-development"
+    ],
+    "nodejs": [
+      "javascript-typescript",
+      "backend-api-design",
+      "web-development"
+    ],
+    "express": [
+      "javascript-typescript",
+      "backend-api-design",
+      "web-development"
+    ],
+    "django": [
+      "python-development",
+      "web-development",
+      "backend-api-design"
+    ],
+    "fastapi": [
+      "python-development",
+      "backend-api-design",
+      "api"
+    ],
+    "flask": [
+      "python-development",
+      "web-development",
+      "backend-api-design"
+    ],
+    "php": [
+      "php-laravel-wordpress",
+      "web-development",
+      "backend-api-design"
+    ],
+    "laravel": [
+      "php-laravel-wordpress",
+      "web-development"
+    ],
+    "wordpress": [
+      "php-laravel-wordpress",
+      "web-development"
+    ],
+    "rust": [
+      "systems-programming",
+      "software-development"
+    ],
+    "golang": [
+      "systems-programming",
+      "backend-api-design"
+    ],
+    "cpp": [
+      "systems-programming",
+      "software-development"
+    ],
+    "csharp": [
+      "software-development",
+      "desktop-gui-development",
+      "game-development"
+    ],
+    "java": [
+      "software-development",
+      "app-development",
+      "backend-api-design"
+    ],
+    "kotlin": [
+      "app-development",
+      "software-development"
+    ],
+    "swift": [
+      "app-development",
+      "software-development"
+    ],
+    "flutter": [
+      "app-development",
+      "ui-ux"
+    ],
+    "api": [
+      "backend-api-design",
+      "web-development"
+    ],
+    "rest": [
+      "backend-api-design",
+      "web-development"
+    ],
+    "graphql": [
+      "backend-api-design",
+      "web-development"
+    ],
+    "websocket": [
+      "backend-api-design",
+      "networking-protocols"
+    ],
+    "socketio": [
+      "javascript-typescript",
+      "backend-api-design",
+      "game-development"
+    ],
+    "sql": [
+      "database",
+      "data-analysis"
+    ],
+    "mysql": [
+      "database",
+      "php-laravel-wordpress"
+    ],
+    "postgres": [
+      "database",
+      "backend-api-design"
+    ],
+    "postgresql": [
+      "database",
+      "backend-api-design"
+    ],
+    "sqlite": [
+      "database",
+      "python-development"
+    ],
+    "redis": [
+      "database",
+      "system-architecture",
+      "performance-optimization"
+    ],
+    "docker": [
+      "devops",
+      "cloud-infrastructure"
+    ],
+    "k8s": [
+      "devops",
+      "cloud-infrastructure",
+      "kubernetes"
+    ],
+    "kubernetes": [
+      "devops",
+      "cloud-infrastructure"
+    ],
+    "aws": [
+      "cloud-infrastructure",
+      "devops"
+    ],
+    "gcp": [
+      "cloud-infrastructure",
+      "devops"
+    ],
+    "azure": [
+      "cloud-infrastructure",
+      "devops"
+    ],
+    "terraform": [
+      "cloud-infrastructure",
+      "devops"
+    ],
+    "git": [
+      "git-github-workflows",
+      "software-development"
+    ],
+    "github": [
+      "git-github-workflows",
+      "github-skill-research"
+    ],
+    "pr": [
+      "git-github-workflows",
+      "code-review-refactoring"
+    ],
+    "ci": [
+      "git-github-workflows",
+      "devops"
+    ],
+    "cd": [
+      "git-github-workflows",
+      "devops"
+    ],
+    "bash": [
+      "linux-shell-scripting",
+      "automation",
+      "devops"
+    ],
+    "shell": [
+      "linux-shell-scripting",
+      "automation"
+    ],
+    "powershell": [
+      "linux-shell-scripting",
+      "automation"
+    ],
+    "linux": [
+      "linux-shell-scripting",
+      "devops"
+    ],
+    "windows": [
+      "linux-shell-scripting",
+      "desktop-gui-development"
+    ],
+    "bug": [
+      "debugging",
+      "testing"
+    ],
+    "bugs": [
+      "debugging",
+      "testing"
+    ],
+    "error": [
+      "debugging",
+      "troubleshooting"
+    ],
+    "crash": [
+      "debugging",
+      "performance-optimization"
+    ],
+    "fix": [
+      "debugging",
+      "code-review-refactoring"
+    ],
+    "refactor": [
+      "code-review-refactoring",
+      "software-development"
+    ],
+    "review": [
+      "code-review-refactoring",
+      "git-github-workflows"
+    ],
+    "arch": [
+      "system-architecture",
+      "software-development"
+    ],
+    "architecture": [
+      "system-architecture",
+      "software-development"
+    ],
+    "scale": [
+      "system-architecture",
+      "performance-optimization"
+    ],
+    "optimize": [
+      "performance-optimization",
+      "code-review-refactoring"
+    ],
+    "slow": [
+      "performance-optimization",
+      "debugging"
+    ],
+    "test": [
+      "testing",
+      "software-development"
+    ],
+    "pytest": [
+      "testing",
+      "python-development"
+    ],
+    "jest": [
+      "testing",
+      "javascript-typescript"
+    ],
+    "docs": [
+      "technical-documentation",
+      "writing"
+    ],
+    "readme": [
+      "technical-documentation",
+      "git-github-workflows"
+    ],
+    "ml": [
+      "ai-machine-learning",
+      "data-analysis"
+    ],
+    "llm": [
+      "ai-machine-learning",
+      "prompt-ai-agents"
+    ],
+    "agent": [
+      "prompt-ai-agents",
+      "github-skill-research",
+      "skill-authoring"
+    ],
+    "agents": [
+      "prompt-ai-agents",
+      "github-skill-research",
+      "skill-authoring"
+    ],
+    "mcp": [
+      "prompt-ai-agents",
+      "backend-api-design"
+    ],
+    "rag": [
+      "prompt-ai-agents",
+      "ai-machine-learning"
+    ],
+    "prompt": [
+      "prompt-ai-agents",
+      "writing"
+    ],
+    "skill": [
+      "skill-authoring",
+      "github-skill-research"
+    ],
+    "skills": [
+      "skill-authoring",
+      "github-skill-research"
+    ],
+    "sec": [
+      "security-testing",
+      "cybersecurity-hardening"
+    ],
+    "security": [
+      "security-testing",
+      "cybersecurity-hardening"
+    ],
+    "owasp": [
+      "cybersecurity-hardening",
+      "security-testing"
+    ],
+    "pentest": [
+      "security-testing",
+      "cybersecurity-hardening"
+    ],
+    "auth": [
+      "cybersecurity-hardening",
+      "backend-api-design"
+    ],
+    "scrape": [
+      "web-scraping",
+      "automation"
+    ],
+    "crawler": [
+      "web-scraping",
+      "python-development"
+    ],
+    "etl": [
+      "data-engineering",
+      "data-analysis"
+    ],
+    "pandas": [
+      "data-analysis",
+      "data-engineering",
+      "python-development"
+    ],
+    "excel": [
+      "data-analysis",
+      "automation"
+    ],
+    "csv": [
+      "data-analysis",
+      "data-engineering"
+    ],
+    "dsa": [
+      "math-algorithms-dsa",
+      "software-development"
+    ],
+    "algorithm": [
+      "math-algorithms-dsa",
+      "software-development"
+    ],
+    "algorithms": [
+      "math-algorithms-dsa",
+      "software-development"
+    ],
+    "math": [
+      "math-algorithms-dsa",
+      "education"
+    ],
+    "gui": [
+      "desktop-gui-development",
+      "ui-ux"
+    ],
+    "electron": [
+      "desktop-gui-development",
+      "javascript-typescript"
+    ],
+    "tauri": [
+      "desktop-gui-development",
+      "systems-programming"
+    ],
+    "tkinter": [
+      "desktop-gui-development",
+      "python-development"
+    ],
+    "pyqt": [
+      "desktop-gui-development",
+      "python-development"
+    ],
+    "web3": [
+      "blockchain-web3",
+      "security-testing"
+    ],
+    "solidity": [
+      "blockchain-web3",
+      "software-development"
+    ],
+    "nginx": [
+      "networking-protocols",
+      "devops"
+    ],
+    "dns": [
+      "networking-protocols",
+      "cloud-infrastructure"
+    ],
+    "http": [
+      "networking-protocols",
+      "backend-api-design"
+    ],
+    "cors": [
+      "networking-protocols",
+      "web-development"
+    ],
+    "yt": [
+      "youtube-script",
+      "seo",
+      "social-media-content"
+    ],
+    "reels": [
+      "social-media-content",
+      "video-editing",
+      "youtube-script"
+    ],
+    "shorts": [
+      "social-media-content",
+      "youtube-script",
+      "video-editing"
+    ],
+    "poster": [
+      "image-design",
+      "ui-ux"
+    ],
+    "thumbnail": [
+      "image-design",
+      "youtube-script",
+      "social-media-content"
+    ],
+    "code": [
+      "software-development",
+      "debugging",
+      "code-review-refactoring"
+    ],
+    "coding": [
+      "software-development",
+      "python-development",
+      "javascript-typescript"
+    ]
+  }
+}
