@@ -363,12 +363,5 @@ For bundled skills or the master, manually back up and remove only the exact int
 | Video/editor/SDK not found | Install the relevant external tool separately after reviewing its official instructions. |
 | Mermaid not rendered | View README on GitHub or a Mermaid-compatible Markdown viewer; use the text workflow fallback. |
 
-## Limitations and verification
-
-- Broad A–Z coverage means extensible guidance, not guaranteed skill availability for every task or agent.
-- Matching is lexical, not semantic. Online results are bounded and dependent on anonymous GitHub access; the engine has no HTML scraping fallback.
-- Skill folders are installed, not automatically executed. No background service, permanent monitoring, automatic package installation, or native host integration is provided.
-- Agent paths are configurable assumptions. Verify them with the installed client before using `all`.
-- This README revision documents the existing implementation; it does not change Python behavior. Local CLI smoke tests are performed separately; live network discovery and native agent skill loading are not verified by this documentation update.
 
 Related specifications and references: [Agent Skills specification](https://agentskills.io/specification), [GitHub REST API documentation](https://docs.github.com/en/rest), [Python downloads](https://www.python.org/downloads/).
